@@ -22,7 +22,7 @@ asmi = {
     "exp"      : "1.5+ years @ Infosys Finacle",
     "gpa"      : "4.00 / 4.00",
     "location" : "Tempe, Arizona",
-    "seeking"  : "AI/ML Internship · Summer 2026",
+    "seeking"  : "AI/ML Or Software Engineering roles for Fall 2026 and Spring 2027",
     "superpower": "turning messy data into decisions ✦"
 }
 ```
