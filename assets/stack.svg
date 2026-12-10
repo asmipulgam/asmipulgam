@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="472" viewBox="0 0 1000 472" font-family="'Inter','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif">
+<defs>
+  <linearGradient id="btn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9F67FF"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+  <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C4B5FD"/><stop offset=".55" stop-color="#8B5CF6"/><stop offset="1" stop-color="#E879F9"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B2D66"/><stop offset=".5" stop-color="#2A2142"/><stop offset="1" stop-color="#1B1530"/></linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+  
+</defs>
+<style>
+  .pulse { animation: pulse 2.4s ease-in-out infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+  .spin { transform-origin: center; transform-box: fill-box; animation: spin 40s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .float { animation: float 6s ease-in-out infinite; }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+  .draw { stroke-dasharray: 400; stroke-dashoffset: 400; animation: draw 2.5s ease-out forwards; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  
+</style>
+<rect x=".5" y=".5" width="999" height="471" rx="22" fill="#0A0812" stroke="#2A2142"/>
+<text x="40" y="50" font-size="12" fill="#A78BFA" font-weight="700" text-anchor="start" letter-spacing="2.4">TECH STACK</text>
+<text x="40" y="88" font-size="30" fill="#F5F3FF" font-weight="800" text-anchor="start" letter-spacing="-.6">Tools I Build With</text>
+<text x="40" y="140" font-size="13.5" fill="#DCD7EE" font-weight="700" text-anchor="start" >Languages</text>
+<rect x="200" y="120" width="72" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="236.2" y="139.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >Python</text>
+<rect x="280.4" y="120" width="58" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="309.2" y="139.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >Java</text>
+<rect x="346.0" y="120" width="102" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="397.0" y="139.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >TypeScript</text>
+<rect x="456.0" y="120" width="102" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="507.0" y="139.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >JavaScript</text>
+<rect x="566.0" y="120" width="50" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="591.1" y="139.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >SQL</text>
+<rect x="624.2" y="120" width="65" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="656.7" y="139.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >Linux</text>
+<text x="40" y="190" font-size="13.5" fill="#DCD7EE" font-weight="700" text-anchor="start" >AI / ML</text>
+<rect x="200" y="170" width="80" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="239.9" y="189.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >PyTorch</text>
+<rect x="287.8" y="170" width="102" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="338.8" y="189.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >TensorFlow</text>
+<rect x="397.8" y="170" width="117" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="456.20000000000005" y="189.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >Hugging Face</text>
+<rect x="522.6" y="170" width="95" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="569.9" y="189.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >LangChain</text>
+<rect x="625.2" y="170" width="95" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="672.5" y="189.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >LangGraph</text>
+<rect x="727.8000000000001" y="170" width="117" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="786.2" y="189.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >Azure OpenAI</text>
+<rect x="852.6000000000001" y="170" width="50" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="877.7000000000002" y="189.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >RAG</text>
+<rect x="910.8000000000002" y="170" width="50" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="935.9000000000002" y="189.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >MCP</text>
+<rect x="200" y="208" width="117" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="258.4" y="227.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >LoRA / QLoRA</text>
+<rect x="324.8" y="208" width="72" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="361.0" y="227.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >OpenCV</text>
+<rect x="405.20000000000005" y="208" width="72" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="441.40000000000003" y="227.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >YOLOv5</text>
+<text x="40" y="278" font-size="13.5" fill="#DCD7EE" font-weight="700" text-anchor="start" >Backend</text>
+<rect x="200" y="258" width="80" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="239.9" y="277.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >FastAPI</text>
+<rect x="287.8" y="258" width="109" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="342.5" y="277.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >Spring Boot</text>
+<rect x="405.20000000000005" y="258" width="72" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="441.40000000000003" y="277.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >Django</text>
+<rect x="485.6" y="258" width="65" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="518.1" y="277.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >Flask</text>
+<rect x="558.6" y="258" width="65" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="591.1" y="277.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >Redis</text>
+<rect x="631.6" y="258" width="58" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="660.4" y="277.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >REST</text>
+<rect x="697.2" y="258" width="95" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="744.5" y="277.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >OAuth 2.0</text>
+<rect x="799.8000000000001" y="258" width="124" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="861.9000000000001" y="277.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >Microservices</text>
+<text x="40" y="328" font-size="13.5" fill="#DCD7EE" font-weight="700" text-anchor="start" >Frontend</text>
+<rect x="200" y="308" width="65" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="232.5" y="327.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >React</text>
+<rect x="273.0" y="308" width="102" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="324.0" y="327.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >TypeScript</text>
+<rect x="383.0" y="308" width="102" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="434.0" y="327.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >HTML / CSS</text>
+<text x="40" y="378" font-size="13.5" fill="#DCD7EE" font-weight="700" text-anchor="start" >Cloud &amp; DevOps</text>
+<rect x="200" y="358" width="50" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="225.1" y="377.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >AWS</text>
+<rect x="258.2" y="358" width="50" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="283.3" y="377.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >GCP</text>
+<rect x="316.4" y="358" width="65" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="348.9" y="377.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >Azure</text>
+<rect x="389.4" y="358" width="72" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="425.59999999999997" y="377.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >Docker</text>
+<rect x="469.79999999999995" y="358" width="102" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="520.8" y="377.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >Kubernetes</text>
+<rect x="579.8" y="358" width="132" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="645.5999999999999" y="377.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >GitHub Actions</text>
+<rect x="719.4" y="358" width="80" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="759.3" y="377.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >Jenkins</text>
+<rect x="807.2" y="358" width="72" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="843.4000000000001" y="377.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >Vercel</text>
+<text x="40" y="428" font-size="13.5" fill="#DCD7EE" font-weight="700" text-anchor="start" >Data</text>
+<rect x="200" y="408" width="102" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="251.0" y="427.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >PostgreSQL</text>
+<rect x="310.0" y="408" width="65" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="342.5" y="427.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >MySQL</text>
+<rect x="383.0" y="408" width="80" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="422.9" y="427.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >MongoDB</text>
+<rect x="470.8" y="408" width="109" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="525.5" y="427.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >CockroachDB</text>
+<rect x="588.2" y="408" width="87" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="631.8000000000001" y="427.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >Pinecone</text>
+<rect x="683.4000000000001" y="408" width="65" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="715.9000000000001" y="427.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >Spark</text>
+<rect x="756.4000000000001" y="408" width="65" height="30" rx="15" fill="#1A1430" stroke="#3E3266"/>
+<text x="788.9000000000001" y="427.5" font-size="12.5" fill="#E4E0F2" font-weight="600" text-anchor="middle" >Kafka</text>
+</svg>

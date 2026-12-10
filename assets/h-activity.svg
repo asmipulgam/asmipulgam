@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="100" viewBox="0 0 1000 100" font-family="'Inter','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif">
+<defs>
+  <linearGradient id="btn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9F67FF"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+  <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C4B5FD"/><stop offset=".55" stop-color="#8B5CF6"/><stop offset="1" stop-color="#E879F9"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B2D66"/><stop offset=".5" stop-color="#2A2142"/><stop offset="1" stop-color="#1B1530"/></linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+  
+</defs>
+<style>
+  .pulse { animation: pulse 2.4s ease-in-out infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+  .spin { transform-origin: center; transform-box: fill-box; animation: spin 40s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .float { animation: float 6s ease-in-out infinite; }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+  .draw { stroke-dasharray: 400; stroke-dashoffset: 400; animation: draw 2.5s ease-out forwards; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  
+</style>
+<rect width="1000" height="100" rx="22" fill="#0A0812" stroke="#2A2142"/>
+<text x="40" y="42" font-size="12" fill="#A78BFA" font-weight="700" text-anchor="start" letter-spacing="2.4">GITHUB ACTIVITY</text>
+<text x="40" y="78" font-size="30" fill="#F5F3FF" font-weight="800" text-anchor="start" letter-spacing="-.6">My Contributions</text>
+<line x1="686" y1="40" x2="686" y2="76" stroke="#4C3D7A"/>
+<line x1="686" y1="58" x2="704" y2="58" stroke="#4C3D7A"/>
+<text x="718" y="54" font-size="13" fill="#A9A3BD" font-weight="400" text-anchor="start" >Every square is a day of commits,</text>
+<text x="718" y="72" font-size="13" fill="#A9A3BD" font-weight="400" text-anchor="start" >reviews and pull requests.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" font-family="'Inter','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif">
+<defs>
+  <linearGradient id="btn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9F67FF"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+  <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C4B5FD"/><stop offset=".55" stop-color="#8B5CF6"/><stop offset="1" stop-color="#E879F9"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B2D66"/><stop offset=".5" stop-color="#2A2142"/><stop offset="1" stop-color="#1B1530"/></linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+  <clipPath id="scr"><rect x="72" y="90" width="216" height="112" rx="4"/></clipPath>
+</defs>
+<style>
+  .pulse { animation: pulse 2.4s ease-in-out infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+  .spin { transform-origin: center; transform-box: fill-box; animation: spin 40s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .float { animation: float 6s ease-in-out infinite; }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+  .draw { stroke-dasharray: 400; stroke-dashoffset: 400; animation: draw 2.5s ease-out forwards; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  
+</style>
+<rect x=".5" y=".5" width="319" height="239" rx="18" fill="#16112A" stroke="url(#edge)"/>
+<ellipse cx="160" cy="226" rx="120" ry="26" fill="#FBBF24" opacity=".22" filter="url(#soft)"/>
+<path d="M20 22l6 0-6 16h-6z" fill="#FBBF24"/><path d="M28 22l6 0-6 16h-6z" fill="#FBBF24" opacity=".6"/>
+<text x="42" y="36" font-size="15" fill="#F5F3FF" font-weight="700" text-anchor="start" >Smart Cart</text>
+<text x="20" y="56" font-size="11.5" fill="#A9A3BD" font-weight="400" text-anchor="start" >Autonomous Navigation</text>
+<g transform="translate(284 20) scale(0.75)" fill="none" stroke="#A9A3BD" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g>
+<rect x="64" y="82" width="232" height="128" rx="8" fill="#1E1833" stroke="#3E3266"/>
+<rect x="72" y="90" width="216" height="112" rx="4" fill="#0C0918"/>
+<g clip-path="url(#scr)"><text x="82" y="106" font-size="11" fill="#F5F3FF" font-weight="700" text-anchor="start" >Smart cart vision</text><rect x="96" y="118" width="64" height="48" rx="3" fill="none" stroke="#FBBF24" stroke-width="1.5"/><text x="98" y="115" font-size="7" fill="#FBBF24" font-weight="700" text-anchor="start" >apple 0.95</text><rect x="176" y="130" width="40" height="40" rx="3" fill="none" stroke="#4ADE80" stroke-width="1.5"/><text x="178" y="127" font-size="7" fill="#4ADE80" font-weight="700" text-anchor="start" >path clear</text><circle cx="252" cy="150" r="30" fill="none" stroke="#FBBF24" stroke-opacity=".3"/><circle cx="252" cy="150" r="18" fill="none" stroke="#FBBF24" stroke-opacity=".3"/><path d="M252 150l26-14" stroke="#FBBF24" stroke-width="2" class="pulse"/><text x="82" y="192" font-size="7.5" fill="#A9A3BD" font-weight="400" text-anchor="start" >YOLOv5 · OpenCV · RFID</text></g>
+<path d="M40 210h280l-12 14H52z" fill="#2B2345"/>
+<path d="M156 210h48l-3 4h-42z" fill="#3E3266"/>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" font-family="'Inter','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif">
+<defs>
+  <linearGradient id="btn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9F67FF"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+  <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C4B5FD"/><stop offset=".55" stop-color="#8B5CF6"/><stop offset="1" stop-color="#E879F9"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B2D66"/><stop offset=".5" stop-color="#2A2142"/><stop offset="1" stop-color="#1B1530"/></linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+  
+</defs>
+<style>
+  .pulse { animation: pulse 2.4s ease-in-out infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+  .spin { transform-origin: center; transform-box: fill-box; animation: spin 40s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .float { animation: float 6s ease-in-out infinite; }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+  .draw { stroke-dasharray: 400; stroke-dashoffset: 400; animation: draw 2.5s ease-out forwards; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  
+</style>
+<rect x=".5" y=".5" width="999" height="269" rx="20" fill="#16112A" stroke="url(#edge)"/>
+<ellipse cx="760" cy="250" rx="220" ry="30" fill="#A3E635" opacity=".18" filter="url(#soft)"/>
+<path d="M34 30l7 0-7 18h-7z" fill="#A3E635"/><path d="M43 30l7 0-7 18h-7z" fill="#A3E635" opacity=".6"/>
+<text x="58" y="46" font-size="20" fill="#F5F3FF" font-weight="800" text-anchor="start" >gpt2-cuda</text>
+<rect x="166" y="30" width="74" height="20" rx="10" fill="#A3E635" fill-opacity=".15" stroke="#A3E635" stroke-opacity=".5"/>
+<text x="203" y="44" font-size="9.5" fill="#A3E635" font-weight="800" text-anchor="middle" letter-spacing="1.2">FEATURED</text>
+<text x="34" y="72" font-size="13" fill="#A9A3BD" font-weight="400" text-anchor="start" >Custom CUDA kernels for GPT-2 inference</text>
+<text x="34" y="106" font-size="13.5" fill="#DCD7EE" font-weight="400" text-anchor="start" >Replaced GPT-2's slowest non-matmul ops with hand-written</text>
+<text x="34" y="126" font-size="13.5" fill="#DCD7EE" font-weight="400" text-anchor="start" >CUDA kernels: LayerNorm, fused bias + GELU, causal softmax</text>
+<text x="34" y="146" font-size="13.5" fill="#DCD7EE" font-weight="400" text-anchor="start" >and FlashAttention-style fused attention, bound to PyTorch</text>
+<text x="34" y="166" font-size="13.5" fill="#DCD7EE" font-weight="400" text-anchor="start" >as a C++ extension, plus a KV cache and a SYCL port.</text>
+<rect x="34" y="190" width="160" height="56" rx="12" fill="#1A1430" stroke="#3E3266"/>
+<text x="48" y="215" font-size="20" fill="#A3E635" font-weight="800" text-anchor="start" >2.60×</text>
+<text x="48" y="234" font-size="11" fill="#A9A3BD" font-weight="400" text-anchor="start" >faster than HF eager</text>
+<rect x="204" y="190" width="160" height="56" rx="12" fill="#1A1430" stroke="#3E3266"/>
+<text x="218" y="215" font-size="20" fill="#A3E635" font-weight="800" text-anchor="start" >1.94×</text>
+<text x="218" y="234" font-size="11" fill="#A9A3BD" font-weight="400" text-anchor="start" >vs PyTorch baseline</text>
+<rect x="374" y="190" width="160" height="56" rx="12" fill="#1A1430" stroke="#3E3266"/>
+<text x="388" y="215" font-size="20" fill="#A3E635" font-weight="800" text-anchor="start" >T4</text>
+<text x="388" y="234" font-size="11" fill="#A9A3BD" font-weight="400" text-anchor="start" >sm_75 · benchmarked</text>
+<g transform="translate(948 28) scale(0.8333333333333334)" fill="none" stroke="#A9A3BD" stroke-width="2.16" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g>
+<rect x="560" y="44" width="380" height="186" rx="10" fill="#1E1833" stroke="#3E3266"/>
+<rect x="570" y="54" width="360" height="166" rx="5" fill="#0C0918"/>
+<text x="586" y="78" font-size="11.5" fill="#F5F3FF" font-weight="700" text-anchor="start" >Tokens / sec · GPT-2 124M</text>
+<text x="914" y="78" font-size="9.5" fill="#A9A3BD" font-weight="500" text-anchor="end" >B=1, T=32</text>
+<text x="586" y="109" font-size="9.5" fill="#A9A3BD" font-weight="600" text-anchor="start" >HF eager</text>
+<rect x="680" y="98" width="73.0" height="16" rx="4" fill="#4C3D7A"/>
+<text x="761.0125786163522" y="110" font-size="10" fill="#A9A3BD" font-weight="700" text-anchor="start" >122.2</text>
+<text x="586" y="139" font-size="9.5" fill="#A9A3BD" font-weight="600" text-anchor="start" >torch.compile</text>
+<rect x="680" y="128" width="116.6" height="16" rx="4" fill="#5B4A8F"/>
+<text x="804.5691823899372" y="140" font-size="10" fill="#A9A3BD" font-weight="700" text-anchor="start" >195.1</text>
+<text x="586" y="169" font-size="9.5" fill="#A9A3BD" font-weight="600" text-anchor="start" >ours · torch</text>
+<rect x="680" y="158" width="98.0" height="16" rx="4" fill="#6D5AA8"/>
+<text x="785.9874213836478" y="170" font-size="10" fill="#A9A3BD" font-weight="700" text-anchor="start" >164</text>
+<text x="586" y="199" font-size="9.5" fill="#A9A3BD" font-weight="600" text-anchor="start" >ours · cuda_flash</text>
+<rect x="680" y="188" width="190.0" height="16" rx="4" fill="#A3E635" filter="url(#glow)"/>
+<text x="878.0" y="200" font-size="10" fill="#F5F3FF" font-weight="700" text-anchor="start" >318</text>
+<path d="M530 230h440l-16 18H546z" fill="#2B2345"/>
+<path d="M720 230h60l-4 5h-52z" fill="#3E3266"/>
+</svg>
